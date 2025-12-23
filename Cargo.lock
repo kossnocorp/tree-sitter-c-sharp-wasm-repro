@@ -291,6 +291,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter"
 version = "0.27.0"
+source = "git+https://github.com/kossnocorp/tree-sitter?branch=wasm-all#fdebe5619f6a64b1edd518864eae706b69e09fd3"
 dependencies = [
  "cc",
  "regex",
@@ -303,6 +304,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter-c-sharp"
 version = "0.23.1"
+source = "git+https://github.com/kossnocorp/tree-sitter-c-sharp?branch=wasm-repro#226cdcdd8794b3f79294ad385bbe3139e633b033"
 dependencies = [
  "cc",
  "tree-sitter-language",
@@ -321,6 +323,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter-language"
 version = "0.1.7"
+source = "git+https://github.com/kossnocorp/tree-sitter?branch=wasm-all#fdebe5619f6a64b1edd518864eae706b69e09fd3"
 
 [[package]]
 name = "unicode-ident"
